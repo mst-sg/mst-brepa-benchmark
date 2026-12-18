@@ -2,6 +2,7 @@
 
 [![Live Workbench](https://img.shields.io/badge/Live_Workbench-app.mst--us.ai-0ea5e9?style=for-the-badge)](https://app.mst-us.ai/step-to-feature-tree?utm_source=github&utm_medium=repo&utm_campaign=mst_brepa_benchmark)
 [![PDM 3D Dedup](https://img.shields.io/badge/PDM_3D_Dedup-0.07ms_CPU-10b981?style=for-the-badge)](https://app.mst-us.ai/pdm-duplicate-search?utm_source=github&utm_medium=repo&utm_campaign=mst_brepa_benchmark)
+[![Hugging Face Model Card](https://img.shields.io/badge/Hugging_Face-MST--BRepA--v5-ffd21e?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/mst-sg/MST-BRepA-v5-MechAware)
 [![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=for-the-badge)](./LICENSE)
 
 **MST-BRepA (`v5-MechAware`, 26.02M params)** is a domain-specific **B-Rep Graph Foundation Model + Deterministic OpenCASCADE Verification Engine** built by [Moore Solution Technology (MST)](https://mst-us.ai/).
