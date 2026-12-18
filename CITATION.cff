@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "MST-BRepA: Deterministic B-Rep Foundation Model Benchmarks & Local STEP Audit Kit"
+message: "If you use these benchmarks or tools in your research or engineering evaluation, please cite as below."
+type: software
+authors:
+  - name: "Moore Solution Technology Pte. Ltd."
+    website: "https://mst-us.ai/"
+repository-code: "https://github.com/mst-sg/mst-brepa-benchmark"
+url: "https://app.mst-us.ai/step-to-feature-tree"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-18"
+keywords:
+  - cad
+  - brep
+  - solidworks
+  - step
+  - feature-recognition
+  - cnc-dfm
+  - pdm-deduplication
+  - opencascade
