@@ -60,6 +60,7 @@ Inspect verified native SOLIDWORKS VBA Feature Tree macro outputs generated dire
 - **P&ID → Native `.SLDASM` Dual Packs** (`SEMI F78 IGS 1.125"` + `VCR`, 3-way P&ID ↔ 3D ↔ BOM highlight): [app.mst-us.ai/pid-to-3d](https://app.mst-us.ai/pid-to-3d?utm_source=github&utm_medium=repo&utm_campaign=mst_brepa_benchmark)
 - **EN 1092-1 / ASME B16.5 Welded Pipe Spool Pack** (DN250 clean-room PDF + 17-solid AP214 STEP + cut list + `.bas`): [app.mst-us.ai/2d-to-3d/piping-spool-to-3d](https://app.mst-us.ai/2d-to-3d/piping-spool-to-3d?utm_source=github&utm_medium=repo&utm_campaign=mst_brepa_benchmark)
 - **Assembly Drawing Readiness Checklist** (separates sourced `GB/T / ISO / DIN / EN / ASME / JIS` standard parts from missing custom sub-part drawings): [app.mst-us.ai/2d-to-3d](https://app.mst-us.ai/2d-to-3d?utm_source=github&utm_medium=repo&utm_campaign=mst_brepa_benchmark)
+- **AI Assembly Mates & Multi-Part Gas-Stick Chains (`Zero Face IDs`, Pure CPU)** — pairwise `v0.8` (`93.0%` 3D symmetry-exact, `25/25` OCC zero-clash, SolidWorks 2024 `12/12` face match) + `v1.1` anonymized `16p` (`15/15` POS, `0/29` clashes) / `32p` (`27/29` non-washer POS) / `40p` (`25/33` non-washer POS, `4/69` minor) chains (discloses `13p` `2/12` & `29`-face OOD `rank6_clash_warning`): [app.mst-us.ai/assembly-mates](https://app.mst-us.ai/assembly-mates?utm_source=github&utm_medium=repo&utm_campaign=mst_brepa_benchmark)
 
 ---
 
@@ -96,6 +97,7 @@ python3 scripts/verify_live_benchmarks.py
 | :--- | :--- | :--- |
 | **Dumb STEP → SOLIDWORKS Feature Tree** | Run NIST FTC-10, NIST CTC-02, SEMI F78 IGS Block & MFC, or upload a non-confidential `.step` | [app.mst-us.ai/step-to-feature-tree](https://app.mst-us.ai/step-to-feature-tree?utm_source=github&utm_medium=repo&utm_campaign=mst_brepa_benchmark) |
 | **PDM 3D Duplicate Audit (0.07 ms)** | Run the 1-click Demo Vault Audit or batch-compare up to 20 non-confidential `.step`/`.dwg` files | [app.mst-us.ai/pdm-duplicate-search](https://app.mst-us.ai/pdm-duplicate-search?utm_source=github&utm_medium=repo&utm_campaign=mst_brepa_benchmark) |
+| **AI Assembly Mates (16p–40p Chains)** | Pairwise dumb STEP mating (`AddMate5` JSON) + interactive 16p/32p/40p gas-stick chains vs. SolidWorks GT | [app.mst-us.ai/assembly-mates](https://app.mst-us.ai/assembly-mates?utm_source=github&utm_medium=repo&utm_campaign=mst_brepa_benchmark) |
 | **Live Benchmarks & Proof Hub** | Full MST-BRepA & NIST 2D-to-3D HLR benchmarks | [app.mst-us.ai/benchmarks/mst-brepa-v3](https://app.mst-us.ai/benchmarks/mst-brepa-v3?utm_source=github&utm_medium=repo&utm_campaign=mst_brepa_benchmark) |
 | **CNC DFM Check** | Automated machinability & hole/pocket inspection from STEP | [app.mst-us.ai/step-to-feature-tree/cnc-dfm-check](https://app.mst-us.ai/step-to-feature-tree/cnc-dfm-check?utm_source=github&utm_medium=repo&utm_campaign=mst_brepa_benchmark) |
 | **Free 2D DrawingDiff V2 & BOM Tools** | Fake-dimension trap detection, P&ID topology diff, vector BOM extraction | [app.mst-us.ai/drawing-diff](https://app.mst-us.ai/drawing-diff?utm_source=github&utm_medium=repo&utm_campaign=mst_brepa_benchmark) |
