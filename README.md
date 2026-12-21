@@ -2,6 +2,7 @@
 
 [![Live Workbench](https://img.shields.io/badge/Live_Workbench-app.mst--us.ai-0ea5e9?style=for-the-badge)](https://app.mst-us.ai/step-to-feature-tree?utm_source=github&utm_medium=repo&utm_campaign=mst_brepa_benchmark)
 [![PDM 3D Dedup](https://img.shields.io/badge/PDM_3D_Dedup-0.07ms_CPU-10b981?style=for-the-badge)](https://app.mst-us.ai/pdm-duplicate-search?utm_source=github&utm_medium=repo&utm_campaign=mst_brepa_benchmark)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25472231.svg)](https://doi.org/10.5281/zenodo.25472231)
 [![PDF Technical Report](https://img.shields.io/badge/PDF-Technical_Report_v5-dc2626?style=for-the-badge)](./docs/MST-BRepA_v5-MechAware_Technical_Report.pdf)
 [![Hugging Face Model Card](https://img.shields.io/badge/Hugging_Face-MST--BRepA--v5-ffd21e?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/mst-sg/MST-BRepA-v5-MechAware)
 [![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=for-the-badge)](./LICENSE)
@@ -118,7 +119,19 @@ npx -y github:mst-sg/mst-cad-mcp
 
 ## Citation
 
-If you reference `MST-BRepA` benchmarks or tooling in technical reports, evaluations, or papers, please cite via [`CITATION.cff`](./CITATION.cff).
+If you reference `MST-BRepA` benchmarks, technical report, or tooling in technical reports, evaluations, or papers, please cite via [`CITATION.cff`](./CITATION.cff) or the permanent Zenodo DOI ([`10.5281/zenodo.25472231`](https://doi.org/10.5281/zenodo.25472231)):
+
+```bibtex
+@techreport{mst2026brepa_v5,
+  title       = {MST-BRepA v5-MechAware: Physics-Aware B-Rep Graph Pretraining, 0.07 ms CPU Vault Deduplication, and Verified Native SolidWorks Feature-Tree Replay},
+  author      = {{Moore Solution Technology Pte. Ltd.}},
+  institution = {Moore Solution Technology Pte. Ltd. (Singapore UEN 202315239E)},
+  year        = {2026},
+  month       = {December},
+  doi         = {10.5281/zenodo.25472231},
+  url         = {https://doi.org/10.5281/zenodo.25472231}
+}
+```
 
 ## License
 
