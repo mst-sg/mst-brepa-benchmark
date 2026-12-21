@@ -1,7 +1,8 @@
 cff-version: 1.2.0
 title: "MST-BRepA v5-MechAware: Physics-Aware B-Rep Graph Pretraining, 0.07 ms CPU Vault Deduplication, and Verified Native SolidWorks Feature-Tree Replay"
 message: "If you use these benchmarks, technical report, or verification tools in your research or engineering evaluation, please cite as below."
-type: software
+type: preprint
+doi: "10.5281/zenodo.25472231"
 authors:
   - name: "Moore Solution Technology Pte. Ltd."
     website: "https://mst-us.ai/"
