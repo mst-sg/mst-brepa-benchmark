@@ -1,15 +1,15 @@
 cff-version: 1.2.0
-title: "MST-BRepA: Deterministic B-Rep Foundation Model Benchmarks & Local STEP Audit Kit"
-message: "If you use these benchmarks or tools in your research or engineering evaluation, please cite as below."
+title: "MST-BRepA v5-MechAware: Physics-Aware B-Rep Graph Pretraining, 0.07 ms CPU Vault Deduplication, and Verified Native SolidWorks Feature-Tree Replay"
+message: "If you use these benchmarks, technical report, or verification tools in your research or engineering evaluation, please cite as below."
 type: software
 authors:
   - name: "Moore Solution Technology Pte. Ltd."
     website: "https://mst-us.ai/"
 repository-code: "https://github.com/mst-sg/mst-brepa-benchmark"
-url: "https://app.mst-us.ai/step-to-feature-tree"
+url: "https://app.mst-us.ai/benchmarks/mst-brepa-v3"
 license: MIT
-version: "1.0.0"
-date-released: "2026-12-18"
+version: "1.1.0"
+date-released: "2026-12-21"
 keywords:
   - cad
   - brep
@@ -18,4 +18,5 @@ keywords:
   - feature-recognition
   - cnc-dfm
   - pdm-deduplication
+  - graph-neural-network
   - opencascade
