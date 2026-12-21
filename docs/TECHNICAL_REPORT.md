@@ -2,7 +2,8 @@
 
 **Author:** Moore Solution Technology Pte. Ltd. (`MST Engineering Intelligence`)  
 **Model Version:** `MST-BRepA v5-MechAware` (26.02M parameters)  
-**Live Verification Endpoint:** `https://app.mst-us.ai/api/brepa/status`
+**Live Verification Endpoint:** `https://app.mst-us.ai/api/brepa/status`  
+**Formatted 4-Page PDF Preprint:** [`docs/MST-BRepA_v5-MechAware_Technical_Report.pdf`](./MST-BRepA_v5-MechAware_Technical_Report.pdf)
 
 ---
 
@@ -20,7 +21,7 @@ General-purpose 3D generative models represent geometry as triangle meshes, SDFs
 
 ## 2. System Architecture Overview
 
-MST-BRepA treats an ISO-10303-21 STEP solid as a **attributed topological face-adjacency graph** $G = (V, E)$ (supporting up to 512 analyzed faces per solid on the public workbench):
+MST-BRepA treats an ISO-10303-21 STEP solid as an **attributed topological face-adjacency graph** $G = (V, E)$ (supporting up to 512 analyzed faces per solid on the public workbench):
 
 - **Node Attributes ($v_i \in V$)**: Analytical surface type (plane, cylinder, cone, torus, sphere, B-spline), true physical scale metrics (area, principal radii, axis direction, local UV-sampled curvature & normal frames), and bounding-box relative positioning.
 - **Edge Attributes ($e_{ij} \in E$)**: Curve type, edge length, convexity/concavity flag, and **exact signed dihedral angles** between adjacent faces (`v5-MechAware` mechanical-physics inductive bias).

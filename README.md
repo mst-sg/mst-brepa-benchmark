@@ -2,6 +2,7 @@
 
 [![Live Workbench](https://img.shields.io/badge/Live_Workbench-app.mst--us.ai-0ea5e9?style=for-the-badge)](https://app.mst-us.ai/step-to-feature-tree?utm_source=github&utm_medium=repo&utm_campaign=mst_brepa_benchmark)
 [![PDM 3D Dedup](https://img.shields.io/badge/PDM_3D_Dedup-0.07ms_CPU-10b981?style=for-the-badge)](https://app.mst-us.ai/pdm-duplicate-search?utm_source=github&utm_medium=repo&utm_campaign=mst_brepa_benchmark)
+[![PDF Technical Report](https://img.shields.io/badge/PDF-Technical_Report_v5-dc2626?style=for-the-badge)](./docs/MST-BRepA_v5-MechAware_Technical_Report.pdf)
 [![Hugging Face Model Card](https://img.shields.io/badge/Hugging_Face-MST--BRepA--v5-ffd21e?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/mst-sg/MST-BRepA-v5-MechAware)
 [![License: MIT](https://img.shields.io/badge/License-MIT-f59e0b?style=for-the-badge)](./LICENSE)
 
@@ -45,7 +46,19 @@ Inspect verified native SOLIDWORKS VBA Feature Tree macro outputs generated dire
 - [`examples/NIST_FTC-10_MST_BRep_SolidWorks.bas`](./examples/NIST_FTC-10_MST_BRep_SolidWorks.bas)
 - [`examples/NIST_CTC-02_MST_BRep_SolidWorks.bas`](./examples/NIST_CTC-02_MST_BRep_SolidWorks.bas)
 
-Read the full architectural & evaluation methodology in [`docs/TECHNICAL_REPORT.md`](./docs/TECHNICAL_REPORT.md).
+### Scaling Law & Native SOLIDWORKS 2024 SP5 Replay Charts
+
+![MST-BRepA Scaling Law vs TUM/Siemens BRepA](./assets/fig1_scaling_law.png)
+
+![Per-Class Accuracy and SolidWorks 2024 SP5 Replay](./assets/fig2_cls_and_sw2024.png)
+
+📄 **Download the 4-page Technical Report (PDF):** [`docs/MST-BRepA_v5-MechAware_Technical_Report.pdf`](./docs/MST-BRepA_v5-MechAware_Technical_Report.pdf)  
+📝 **Markdown source:** [`docs/TECHNICAL_REPORT.md`](./docs/TECHNICAL_REPORT.md)
+
+### Additional Clean-Room Public Downloads (Zero Login, Zero Customer Data)
+- **P&ID → Native `.SLDASM` Dual Packs** (`SEMI F78 IGS 1.125"` + `VCR`, 3-way P&ID ↔ 3D ↔ BOM highlight): [app.mst-us.ai/pid-to-3d](https://app.mst-us.ai/pid-to-3d?utm_source=github&utm_medium=repo&utm_campaign=mst_brepa_benchmark)
+- **EN 1092-1 / ASME B16.5 Welded Pipe Spool Pack** (DN250 clean-room PDF + 17-solid AP214 STEP + cut list + `.bas`): [app.mst-us.ai/2d-to-3d/piping-spool-to-3d](https://app.mst-us.ai/2d-to-3d/piping-spool-to-3d?utm_source=github&utm_medium=repo&utm_campaign=mst_brepa_benchmark)
+- **Assembly Drawing Readiness Checklist** (separates sourced `GB/T / ISO / DIN / EN / ASME / JIS` standard parts from missing custom sub-part drawings): [app.mst-us.ai/2d-to-3d](https://app.mst-us.ai/2d-to-3d?utm_source=github&utm_medium=repo&utm_campaign=mst_brepa_benchmark)
 
 ---
 
