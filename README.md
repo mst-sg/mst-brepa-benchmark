@@ -1,7 +1,8 @@
 # MST-BRepA: Deterministic B-Rep Foundation Model Benchmarks & Local STEP Audit Kit
 
 [![Live Workbench](https://img.shields.io/badge/Live_Workbench-app.mst--us.ai-0ea5e9?style=for-the-badge)](https://app.mst-us.ai/step-to-feature-tree?utm_source=github&utm_medium=repo&utm_campaign=mst_brepa_benchmark)
-[![PDM 3D Dedup](https://img.shields.io/badge/PDM_3D_Dedup-0.07ms_CPU-10b981?style=for-the-badge)](https://app.mst-us.ai/pdm-duplicate-search?utm_source=github&utm_medium=repo&utm_campaign=mst_brepa_benchmark)
+[![v2.6 Changelog](https://img.shields.io/badge/Release-v2.6_Changelog-10b981?style=for-the-badge)](https://app.mst-us.ai/changelog?utm_source=github&utm_medium=repo&utm_campaign=mst_brepa_benchmark)
+[![PDM 3D Dedup](https://img.shields.io/badge/PDM_3D_Dedup-0.07ms_CPU-06b6d4?style=for-the-badge)](https://app.mst-us.ai/pdm-duplicate-search?utm_source=github&utm_medium=repo&utm_campaign=mst_brepa_benchmark)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25472231.svg)](https://doi.org/10.5281/zenodo.25472231)
 [![PDF Technical Report](https://img.shields.io/badge/PDF-Technical_Report_v5-dc2626?style=for-the-badge)](./docs/MST-BRepA_v5-MechAware_Technical_Report.pdf)
 [![Hugging Face Model Card](https://img.shields.io/badge/Hugging_Face-MST--BRepA--v5-ffd21e?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/mst-sg/MST-BRepA-v5-MechAware)
@@ -36,6 +37,14 @@ All numbers below are live on [`https://app.mst-us.ai/api/brepa/status`](https:/
 | **20-Class Part Classification** | Top-1 / Top-3 / Coarse | **84.27% / 95.68% / 91.44%** | Filename-stripped industrial components (Macro-F1: **76.38%**) |
 | **PDM 3D Duplicate Audit** | Pure-CPU Query Latency | **0.07 ms / query** | 5,452 indexed exemplars; **37.57%** real PDM duplicate rate found |
 | **SOLIDWORKS 2024 SP5 Verification** | Clean Rebuild / Feature Pass | **100% / 87.2%** | Tested directly in native SOLIDWORKS 2024 SP5 (see [`examples/`](./examples/)) |
+| **Multi-Z Stepped STEP (`v5.2`, Dec 2026)** | 3D Volumetric IoU / Volume Match | **89.6% / 95.7%** | Lifted from `21.2%` via multi-tier boss/cut slab decomposition + concave bore recovery |
+
+<p align="center">
+  <img src="./assets/01_v26_industrial_cad_breakthroughs.png" alt="MST AI Engineer v2.6 Real-World CAD & BOM Benchmarks" width="100%" />
+</p>
+
+> **Independent Native SOLIDWORKS 2024 Proof on GrabCAD:** Download, open, edit mates, and rebuild our 22-part `.SLDASM` / `.SLDPRT` semiconductor gas-box assembly directly in SOLIDWORKS:
+> 👉 [SiH4 Purge Bridge Semiconductor GasBox Assembly (22 Native SOLIDWORKS Files)](https://grabcad.com/library/sih4-purge-bridge-semiconductor-gasbox-assembly-solidworks-2024-sldasm-1) · Release notes: [`app.mst-us.ai/changelog`](https://app.mst-us.ai/changelog) · Promo code **`PH2027`** / **`HN2027`** (3 free credits)
 
 ### Live Workbench Visual Proofs (100% Public NIST & SEMI Benchmark Parts)
 
